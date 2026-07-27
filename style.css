@@ -1,0 +1,91 @@
+.container {
+  background-color: #3f3333;
+  display: grid;
+  grid-template-columns: auto auto auto auto;
+  grid-auto-rows: 50px;
+  gap: 10px
+}
+.item{
+  background-color: #245f7a;
+  color: rgb(183, 42, 211);
+  font-size: 30px;
+  padding: 10px;
+  text-align: center;
+  font-family: Arial, Helvetica, sans-serif;
+}
+.Potato1{
+  background-color: #247a32;
+grid-row-start: 1;
+grid-row-end: 3;
+grid-column-start: 1;
+grid-column-end: 1;
+}
+.Potato2{
+background-color: #6d6b18e8;
+grid-row-start: 1;
+grid-row-end: 5;
+grid-column-start: 2;
+grid-column-end: 2;
+}
+.Potato3{
+background-color: #C2B280;
+grid-row-start: 5;
+grid-row-end: 3;
+grid-column-start: 4;
+grid-column-end: 4;
+}
+.Potato4{
+background-color: rgb(156, 142, 190);
+grid-row-start: 4;
+grid-row-end: 12;
+grid-column-start: 1;
+grid-column-end: 1;
+}
+.Potato5{
+background-color: #45c98ba2;
+grid-row-start: 1;
+grid-row-end: 3;
+grid-column-start: 4;
+grid-column-end: 4; 
+}
+.Potato6{
+background-color: black;
+grid-row-start: 4;
+grid-row-end: 12;
+grid-column-start: 3;
+grid-column-end: 3;
+} 
+.Potato7{
+background-color: rgb(98, 0, 255);
+grid-row-start: 1;
+grid-row-end: 4;
+grid-column-start: 2;
+grid-column-end: 5;
+}
+.Potato8{
+background-color: #e7b419;
+grid-row-start: 1;
+grid-row-end: 1;
+grid-column-start: 2;
+grid-column-end: 5;
+}
+.Potato9{
+background-color: #80c2c2;
+grid-row-start: 1; 
+grid-row-end: 1;
+grid-column-start: 9;
+grid-column-end: 4; 
+}
+.Potato10{
+background-color: yellowgreen;
+grid-row-start: 9;
+grid-row-end: 3;
+}
+.Potato11{
+background-color: red;
+grid-column-start: 4;
+grid-column-end: 6;
+}
+.Potato12{
+background-color: #be6e86;
+}
